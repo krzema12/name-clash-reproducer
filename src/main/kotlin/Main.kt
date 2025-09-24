@@ -1,6 +1,8 @@
 import somepackage.someclass
+import somepackage.SomeClass
 
 fun main() {
     println("Hello World!")
-    someclass(param2 = "Hello")
+    SomeClass(foo = "Hello")
+    someclass(bar = "Hello")
 }

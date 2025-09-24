@@ -1,3 +1,7 @@
 package somepackage
 
-class someclass(val param2: String)
+class someclass(val bar: String) {
+    fun run() {
+        println("Hello from someclass")
+    }
+}
